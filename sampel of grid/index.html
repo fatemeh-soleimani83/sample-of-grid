@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashboard</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Vazirmatn;
+
+        }
+
+        .container {
+            display: grid;
+            grid-template-areas:
+                "sidebar header "
+                "sidebar main ";
+            grid-template-columns: 30% 70%;
+            gap: 5px;
+            padding: 5px;
+        }
+
+        .container>div {
+            padding: 10px;
+        }
+
+
+        .container>div.sidebar {
+            grid-area: sidebar;
+            background-color: #2d363f;
+            color: #f2f2f2;
+            padding: 20px;
+        }
+
+        .container>div.header {
+            grid: header;
+            background-color: #26749c;
+            color: #f2f2f2;
+            text-align: right;
+        }
+
+        .container>div.main {
+            grid-area: main;
+            background-color: #f5f6fa;
+            /* color: #f2f2f2; */
+
+        }
+
+        div.cards {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        div.card {
+            flex: 1;
+            padding: 20px;
+            margin: 30px;
+            border-radius: 8px;
+            box-sizing: border-box solid #6c757d;
+            background-color: #fff;
+            box-shadow: 0px 0px 5px #aaa;
+        }
+
+        table {
+            width: 80%;
+            margin: 10px auto;
+            border-collapse: collapse;
+        }
+
+        table tr>td,
+        table tr>th{
+            border-bottom: 1px solid #4A4E69;
+        }
+
+        @media(max-width:720px) {
+            .container {
+                display: grid;
+                grid-template-areas:
+                    "content"
+                    " header"
+                    "sidebar"
+                    "main"
+                    "cards";
+
+                grid-template-columns: 100% 100% 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+
+    <div class="container">
+        <div class="header">
+            <h2>داشبورد مدیریتی</h2>
+            <p>خوش آمدید</p>
+
+        </div>
+        <div class="sidebar">
+            <h2>منو</h2>
+            <ul>
+                <li>خانه</li>
+                <li>گزارش ها</li>
+                <li>تنظیمات</li>
+            </ul>
+        </div>
+        <div class="main">
+
+            <div class="cards">
+                <div class="card">
+                    <h3>کاربران فعال</h3>
+                    <p>234 نفر</p>
+
+                </div>
+
+                <div class="card">
+                    <h3>درآمد امروز</h3>
+                    <p>5/600/000 تومان</p>
+
+                </div>
+                <div class="card">
+                    <h3>سفارشات جدید</h3>
+                    <p>45 سفارش</p>
+
+                </div>
+
+            </div>
+            <section class="grid">
+                <table>
+                    <tr>
+                        <th>شناسه</th>
+                        <th>مشتری</th>
+                        <th>مبلغ</th>
+                        <th>وضعیت</th>
+                    </tr>
+                    <tbody>
+                        <tr>
+                            <td>#1023 </td>
+                            <td>علی رضایی </td>
+                            <td> ۲۵۰٬۰۰۰ تومان </td>
+                            <td> در حال پردازش </td>
+                        </tr>
+                        <tr>
+                            <td>#1024 </td>
+                            <td>سارا احمدی</td>
+                            <td>۸۰۰٬۰۰۰ تومان</td>
+                            <td>ارسال شد</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+
+
+
+
+
+
+</body>
+
+</html>
